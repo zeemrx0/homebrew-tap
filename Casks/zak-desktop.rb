@@ -1,6 +1,6 @@
 cask "zak-desktop" do
-  version "0.5.0"
-  sha256 "f51d19b3a229f5a65424749993d1398a4d8722cdc7bd757743520580ddeb382e"
+  version "0.6.0"
+  sha256 "054fd607b6ea06fe6433364b3325cdd4ed3ce1ecb96c4bcff69983c7ba8df915"
 
   url "https://github.com/zeemrx0/zak-app/releases/download/v#{version}/zak-desktop-#{version}-arm64.zip"
   name "zAgentKit"
