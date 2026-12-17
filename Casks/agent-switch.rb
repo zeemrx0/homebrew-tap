@@ -1,6 +1,6 @@
 cask "agent-switch" do
-  version "0.1.23"
-  sha256 "b72c8b32aeca35adeabc2a05d6c603d2085306ea091103b5fdb15f0ca81d89b5"
+  version "0.1.24"
+  sha256 "29f64511523188b1560ed8f94a160bd78ccc41396dd995d4b76785f30ff67cb0"
 
   url "https://github.com/ZeeMRx0/agent-switch/releases/download/v#{version}/Agent-Switch-#{version}-arm64.zip"
   name "Agent Switch"
